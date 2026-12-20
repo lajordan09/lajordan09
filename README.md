@@ -160,9 +160,7 @@ Upcoming areas of exploration include:
 
 📧 **Email:** laquita901@gmail.com
 
-💼 **LinkedIn:** https://www.linkedin.com/in/laquitajordan-memphis/
-
-🌐 **Portfolio:** https://bold.pro/my/laquita-jordan
+🌐 **Portfolio:** 
 
 ---
 
